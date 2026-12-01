@@ -1,0 +1,17 @@
+Secure Boot security test report
+Generated: 2026-12-01 20:28:31 UTC
+
+ID  Case                                            Expected        Actual          Result
+--------------------------------------------------------------------------------------------
+1   Original firmware + correct signature           BOOT ALLOWED    BOOT ALLOWED    PASS
+    Digital signature is valid under the Root of Trust.
+2   Modified firmware + original signature          BOOT HALTED     BOOT HALTED     PASS
+    Unauthorized or modified firmware was rejected.
+3   Original firmware + incorrect public key        BOOT HALTED     BOOT HALTED     PASS
+    Unauthorized or modified firmware was rejected.
+4   Missing signature                               BOOT HALTED     BOOT HALTED     PASS
+    Signature file is missing.
+5   Corrupted signature                             BOOT HALTED     BOOT HALTED     PASS
+    Unauthorized or modified firmware was rejected.
+--------------------------------------------------------------------------------------------
+5/5 tests passed

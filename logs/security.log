@@ -1,0 +1,1166 @@
+2026-12-01 21:43:37,651 INFO 
+=== Secure Bootloader Verification ===
+[1] Load Root of Trust public key: OK (RSA-2048, keys/public_key.pem)
+[2] Load firmware image: OK (firmware/firmware.bin, 1186 bytes)
+[3] Compute SHA-256: OK (8c489b4cf4e495dd7a80f75f6bcc60e959f033a852085d923933bbb101ac6f52)
+[4] Load digital signature: OK (signatures/firmware.sig, 256 bytes)
+[5] Verify RSA-PSS signature: OK
+[6] Transfer execution: BOOT ALLOWED
+
+**********************************************
+                 BOOT ALLOWED                 
+**********************************************
+Digital signature is valid under the Root of Trust.
+
+--- Simulated firmware execution ---
+Image name: demo-boot-fw
+Version: 1.0.0
+Payload: 1122 bytes
+Entry (simulated): 0x08000100
+Device initialization routine completed.
+2026-12-01 21:43:37,652 INFO 
+=== Secure Bootloader Verification ===
+[1] Load Root of Trust public key: OK (RSA-2048, keys/public_key.pem)
+[2] Load firmware image: OK (firmware/firmware_modified.bin, 1186 bytes)
+[3] Compute SHA-256: OK (06387e77371f7109d01b8910b2dda847af36f6c5b206434022ccc31fe259421e)
+[4] Load digital signature: OK (signatures/firmware.sig, 256 bytes)
+[5] Verify RSA-PSS signature: FAIL (signature does not match this firmware and Root of Trust key)
+[6] Transfer execution: BOOT HALTED
+
+**********************************************
+                 BOOT HALTED                  
+**********************************************
+Unauthorized or modified firmware was rejected.
+Firmware execution was not started.
+2026-12-01 21:43:37,653 INFO 
+=== Secure Bootloader Verification ===
+[1] Load Root of Trust public key: OK (RSA-2048, keys/untrusted_public.pem)
+[2] Load firmware image: OK (firmware/firmware.bin, 1186 bytes)
+[3] Compute SHA-256: OK (8c489b4cf4e495dd7a80f75f6bcc60e959f033a852085d923933bbb101ac6f52)
+[4] Load digital signature: OK (signatures/firmware.sig, 256 bytes)
+[5] Verify RSA-PSS signature: FAIL (signature does not match this firmware and Root of Trust key)
+[6] Transfer execution: BOOT HALTED
+
+**********************************************
+                 BOOT HALTED                  
+**********************************************
+Unauthorized or modified firmware was rejected.
+Firmware execution was not started.
+2026-12-01 21:43:37,654 INFO 
+=== Secure Bootloader Verification ===
+[1] Load Root of Trust public key: OK (RSA-2048, keys/public_key.pem)
+[2] Load firmware image: OK (firmware/firmware.bin, 1186 bytes)
+[3] Compute SHA-256: OK (8c489b4cf4e495dd7a80f75f6bcc60e959f033a852085d923933bbb101ac6f52)
+[4] Load digital signature: FAIL (not found: signatures/missing_firmware.sig)
+[5] Verify RSA-PSS signature: SKIPPED
+[6] Transfer execution: BOOT HALTED
+
+**********************************************
+                 BOOT HALTED                  
+**********************************************
+Signature file is missing.
+Firmware execution was not started.
+2026-12-01 21:43:37,654 INFO 
+=== Secure Bootloader Verification ===
+[1] Load Root of Trust public key: OK (RSA-2048, keys/public_key.pem)
+[2] Load firmware image: OK (firmware/firmware.bin, 1186 bytes)
+[3] Compute SHA-256: OK (8c489b4cf4e495dd7a80f75f6bcc60e959f033a852085d923933bbb101ac6f52)
+[4] Load digital signature: OK (signatures/firmware_corrupted.sig, 256 bytes)
+[5] Verify RSA-PSS signature: FAIL (signature does not match this firmware and Root of Trust key)
+[6] Transfer execution: BOOT HALTED
+
+**********************************************
+                 BOOT HALTED                  
+**********************************************
+Unauthorized or modified firmware was rejected.
+Firmware execution was not started.
+2026-12-01 21:44:58,344 INFO 
+=== Secure Bootloader Verification ===
+[1] Load Root of Trust public key: OK (RSA-2048, keys/public_key.pem)
+[2] Load firmware image: OK (firmware/firmware.bin, 1186 bytes)
+[3] Compute SHA-256: OK (8c489b4cf4e495dd7a80f75f6bcc60e959f033a852085d923933bbb101ac6f52)
+[4] Load digital signature: OK (signatures/firmware.sig, 256 bytes)
+[5] Verify RSA-PSS signature: OK
+[6] Transfer execution: BOOT ALLOWED
+
+**********************************************
+                 BOOT ALLOWED                 
+**********************************************
+Digital signature is valid under the Root of Trust.
+
+--- Simulated firmware execution ---
+Image name: demo-boot-fw
+Version: 1.0.0
+Payload: 1122 bytes
+Entry (simulated): 0x08000100
+Device initialization routine completed.
+2026-12-01 21:44:58,442 INFO 
+=== Secure Bootloader Verification ===
+[1] Load Root of Trust public key: OK (RSA-2048, keys/public_key.pem)
+[2] Load firmware image: OK (firmware/firmware_modified.bin, 1186 bytes)
+[3] Compute SHA-256: OK (06387e77371f7109d01b8910b2dda847af36f6c5b206434022ccc31fe259421e)
+[4] Load digital signature: OK (signatures/firmware.sig, 256 bytes)
+[5] Verify RSA-PSS signature: FAIL (signature does not match this firmware and Root of Trust key)
+[6] Transfer execution: BOOT HALTED
+
+**********************************************
+                 BOOT HALTED                  
+**********************************************
+Unauthorized or modified firmware was rejected.
+Firmware execution was not started.
+2026-12-01 21:45:03,487 INFO 
+=== Secure Bootloader Verification ===
+[1] Load Root of Trust public key: OK (RSA-2048, keys/public_key.pem)
+[2] Load firmware image: OK (firmware/firmware.bin, 1186 bytes)
+[3] Compute SHA-256: OK (8c489b4cf4e495dd7a80f75f6bcc60e959f033a852085d923933bbb101ac6f52)
+[4] Load digital signature: OK (signatures/firmware.sig, 256 bytes)
+[5] Verify RSA-PSS signature: OK
+[6] Transfer execution: BOOT ALLOWED
+
+**********************************************
+                 BOOT ALLOWED                 
+**********************************************
+Digital signature is valid under the Root of Trust.
+
+--- Simulated firmware execution ---
+Image name: demo-boot-fw
+Version: 1.0.0
+Payload: 1122 bytes
+Entry (simulated): 0x08000100
+Device initialization routine completed.
+2026-12-01 21:45:03,489 INFO 
+=== Secure Bootloader Verification ===
+[1] Load Root of Trust public key: OK (RSA-2048, keys/public_key.pem)
+[2] Load firmware image: OK (firmware/firmware_modified.bin, 1186 bytes)
+[3] Compute SHA-256: OK (06387e77371f7109d01b8910b2dda847af36f6c5b206434022ccc31fe259421e)
+[4] Load digital signature: OK (signatures/firmware.sig, 256 bytes)
+[5] Verify RSA-PSS signature: FAIL (signature does not match this firmware and Root of Trust key)
+[6] Transfer execution: BOOT HALTED
+
+**********************************************
+                 BOOT HALTED                  
+**********************************************
+Unauthorized or modified firmware was rejected.
+Firmware execution was not started.
+2026-12-01 21:45:03,582 INFO 
+=== Secure Bootloader Verification ===
+[1] Load Root of Trust public key: OK (RSA-2048, keys/public_key.pem)
+[2] Load firmware image: OK (firmware/firmware.bin, 1186 bytes)
+[3] Compute SHA-256: OK (8c489b4cf4e495dd7a80f75f6bcc60e959f033a852085d923933bbb101ac6f52)
+[4] Load digital signature: OK (signatures/firmware.sig, 256 bytes)
+[5] Verify RSA-PSS signature: OK
+[6] Transfer execution: BOOT ALLOWED
+
+**********************************************
+                 BOOT ALLOWED                 
+**********************************************
+Digital signature is valid under the Root of Trust.
+
+--- Simulated firmware execution ---
+Image name: demo-boot-fw
+Version: 1.0.0
+Payload: 1122 bytes
+Entry (simulated): 0x08000100
+Device initialization routine completed.
+2026-12-01 21:45:03,583 INFO 
+=== Secure Bootloader Verification ===
+[1] Load Root of Trust public key: OK (RSA-2048, keys/public_key.pem)
+[2] Load firmware image: OK (firmware/firmware_modified.bin, 1186 bytes)
+[3] Compute SHA-256: OK (06387e77371f7109d01b8910b2dda847af36f6c5b206434022ccc31fe259421e)
+[4] Load digital signature: OK (signatures/firmware.sig, 256 bytes)
+[5] Verify RSA-PSS signature: FAIL (signature does not match this firmware and Root of Trust key)
+[6] Transfer execution: BOOT HALTED
+
+**********************************************
+                 BOOT HALTED                  
+**********************************************
+Unauthorized or modified firmware was rejected.
+Firmware execution was not started.
+2026-12-01 21:45:03,584 INFO 
+=== Secure Bootloader Verification ===
+[1] Load Root of Trust public key: OK (RSA-2048, keys/untrusted_public.pem)
+[2] Load firmware image: OK (firmware/firmware.bin, 1186 bytes)
+[3] Compute SHA-256: OK (8c489b4cf4e495dd7a80f75f6bcc60e959f033a852085d923933bbb101ac6f52)
+[4] Load digital signature: OK (signatures/firmware.sig, 256 bytes)
+[5] Verify RSA-PSS signature: FAIL (signature does not match this firmware and Root of Trust key)
+[6] Transfer execution: BOOT HALTED
+
+**********************************************
+                 BOOT HALTED                  
+**********************************************
+Unauthorized or modified firmware was rejected.
+Firmware execution was not started.
+2026-12-01 21:45:03,584 INFO 
+=== Secure Bootloader Verification ===
+[1] Load Root of Trust public key: OK (RSA-2048, keys/public_key.pem)
+[2] Load firmware image: OK (firmware/firmware.bin, 1186 bytes)
+[3] Compute SHA-256: OK (8c489b4cf4e495dd7a80f75f6bcc60e959f033a852085d923933bbb101ac6f52)
+[4] Load digital signature: FAIL (not found: signatures/missing_firmware.sig)
+[5] Verify RSA-PSS signature: SKIPPED
+[6] Transfer execution: BOOT HALTED
+
+**********************************************
+                 BOOT HALTED                  
+**********************************************
+Signature file is missing.
+Firmware execution was not started.
+2026-12-01 21:45:03,585 INFO 
+=== Secure Bootloader Verification ===
+[1] Load Root of Trust public key: OK (RSA-2048, keys/public_key.pem)
+[2] Load firmware image: OK (firmware/firmware.bin, 1186 bytes)
+[3] Compute SHA-256: OK (8c489b4cf4e495dd7a80f75f6bcc60e959f033a852085d923933bbb101ac6f52)
+[4] Load digital signature: OK (signatures/firmware_corrupted.sig, 256 bytes)
+[5] Verify RSA-PSS signature: FAIL (signature does not match this firmware and Root of Trust key)
+[6] Transfer execution: BOOT HALTED
+
+**********************************************
+                 BOOT HALTED                  
+**********************************************
+Unauthorized or modified firmware was rejected.
+Firmware execution was not started.
+2026-12-01 21:52:53,097 INFO 
+=== Secure Bootloader Verification ===
+[1] Load Root of Trust public key: OK (RSA-2048, keys/public_key.pem)
+[2] Load firmware image: OK (firmware/firmware.bin, 1186 bytes)
+[3] Compute SHA-256: OK (8c489b4cf4e495dd7a80f75f6bcc60e959f033a852085d923933bbb101ac6f52)
+[4] Load digital signature: OK (signatures/firmware.sig, 256 bytes)
+[5] Verify RSA-PSS signature: OK
+[6] Transfer execution: BOOT ALLOWED
+
+**********************************************
+                 BOOT ALLOWED                 
+**********************************************
+Digital signature is valid under the Root of Trust.
+
+--- Simulated firmware execution ---
+Image name: demo-boot-fw
+Version: 1.0.0
+Payload: 1122 bytes
+Entry (simulated): 0x08000100
+Device initialization routine completed.
+2026-12-01 21:52:54,601 INFO 
+=== Secure Bootloader Verification ===
+[1] Load Root of Trust public key: OK (RSA-2048, keys/public_key.pem)
+[2] Load firmware image: OK (firmware/firmware_modified.bin, 1186 bytes)
+[3] Compute SHA-256: OK (06387e77371f7109d01b8910b2dda847af36f6c5b206434022ccc31fe259421e)
+[4] Load digital signature: OK (signatures/firmware.sig, 256 bytes)
+[5] Verify RSA-PSS signature: FAIL (signature does not match this firmware and Root of Trust key)
+[6] Transfer execution: BOOT HALTED
+
+**********************************************
+                 BOOT HALTED                  
+**********************************************
+Unauthorized or modified firmware was rejected.
+Firmware execution was not started.
+2026-12-01 21:52:55,652 INFO 
+=== Secure Bootloader Verification ===
+[1] Load Root of Trust public key: OK (RSA-2048, keys/public_key.pem)
+[2] Load firmware image: OK (firmware/firmware.bin, 1186 bytes)
+[3] Compute SHA-256: OK (8c489b4cf4e495dd7a80f75f6bcc60e959f033a852085d923933bbb101ac6f52)
+[4] Load digital signature: OK (signatures/firmware.sig, 256 bytes)
+[5] Verify RSA-PSS signature: OK
+[6] Transfer execution: BOOT ALLOWED
+
+**********************************************
+                 BOOT ALLOWED                 
+**********************************************
+Digital signature is valid under the Root of Trust.
+
+--- Simulated firmware execution ---
+Image name: demo-boot-fw
+Version: 1.0.0
+Payload: 1122 bytes
+Entry (simulated): 0x08000100
+Device initialization routine completed.
+2026-12-01 21:52:55,653 INFO 
+=== Secure Bootloader Verification ===
+[1] Load Root of Trust public key: OK (RSA-2048, keys/public_key.pem)
+[2] Load firmware image: OK (firmware/firmware_modified.bin, 1186 bytes)
+[3] Compute SHA-256: OK (06387e77371f7109d01b8910b2dda847af36f6c5b206434022ccc31fe259421e)
+[4] Load digital signature: OK (signatures/firmware.sig, 256 bytes)
+[5] Verify RSA-PSS signature: FAIL (signature does not match this firmware and Root of Trust key)
+[6] Transfer execution: BOOT HALTED
+
+**********************************************
+                 BOOT HALTED                  
+**********************************************
+Unauthorized or modified firmware was rejected.
+Firmware execution was not started.
+2026-12-01 21:52:55,654 INFO 
+=== Secure Bootloader Verification ===
+[1] Load Root of Trust public key: OK (RSA-2048, keys/untrusted_public.pem)
+[2] Load firmware image: OK (firmware/firmware.bin, 1186 bytes)
+[3] Compute SHA-256: OK (8c489b4cf4e495dd7a80f75f6bcc60e959f033a852085d923933bbb101ac6f52)
+[4] Load digital signature: OK (signatures/firmware.sig, 256 bytes)
+[5] Verify RSA-PSS signature: FAIL (signature does not match this firmware and Root of Trust key)
+[6] Transfer execution: BOOT HALTED
+
+**********************************************
+                 BOOT HALTED                  
+**********************************************
+Unauthorized or modified firmware was rejected.
+Firmware execution was not started.
+2026-12-01 21:52:55,655 INFO 
+=== Secure Bootloader Verification ===
+[1] Load Root of Trust public key: OK (RSA-2048, keys/public_key.pem)
+[2] Load firmware image: OK (firmware/firmware.bin, 1186 bytes)
+[3] Compute SHA-256: OK (8c489b4cf4e495dd7a80f75f6bcc60e959f033a852085d923933bbb101ac6f52)
+[4] Load digital signature: FAIL (not found: signatures/missing_firmware.sig)
+[5] Verify RSA-PSS signature: SKIPPED
+[6] Transfer execution: BOOT HALTED
+
+**********************************************
+                 BOOT HALTED                  
+**********************************************
+Signature file is missing.
+Firmware execution was not started.
+2026-12-01 21:52:55,657 INFO 
+=== Secure Bootloader Verification ===
+[1] Load Root of Trust public key: OK (RSA-2048, keys/public_key.pem)
+[2] Load firmware image: OK (firmware/firmware.bin, 1186 bytes)
+[3] Compute SHA-256: OK (8c489b4cf4e495dd7a80f75f6bcc60e959f033a852085d923933bbb101ac6f52)
+[4] Load digital signature: OK (signatures/firmware_corrupted.sig, 256 bytes)
+[5] Verify RSA-PSS signature: FAIL (signature does not match this firmware and Root of Trust key)
+[6] Transfer execution: BOOT HALTED
+
+**********************************************
+                 BOOT HALTED                  
+**********************************************
+Unauthorized or modified firmware was rejected.
+Firmware execution was not started.
+2026-12-01 21:53:09,702 INFO 
+=== Secure Bootloader Verification ===
+[1] Load Root of Trust public key: OK (RSA-2048, keys/public_key.pem)
+[2] Load firmware image: OK (firmware/firmware.bin, 1186 bytes)
+[3] Compute SHA-256: OK (8c489b4cf4e495dd7a80f75f6bcc60e959f033a852085d923933bbb101ac6f52)
+[4] Load digital signature: OK (signatures/firmware.sig, 256 bytes)
+[5] Verify RSA-PSS signature: OK
+[6] Transfer execution: BOOT ALLOWED
+
+**********************************************
+                 BOOT ALLOWED                 
+**********************************************
+Digital signature is valid under the Root of Trust.
+
+--- Simulated firmware execution ---
+Image name: demo-boot-fw
+Version: 1.0.0
+Payload: 1122 bytes
+Entry (simulated): 0x08000100
+Device initialization routine completed.
+2026-12-01 21:53:09,703 INFO 
+=== Secure Bootloader Verification ===
+[1] Load Root of Trust public key: OK (RSA-2048, keys/public_key.pem)
+[2] Load firmware image: OK (firmware/firmware_modified.bin, 1186 bytes)
+[3] Compute SHA-256: OK (06387e77371f7109d01b8910b2dda847af36f6c5b206434022ccc31fe259421e)
+[4] Load digital signature: OK (signatures/firmware.sig, 256 bytes)
+[5] Verify RSA-PSS signature: FAIL (signature does not match this firmware and Root of Trust key)
+[6] Transfer execution: BOOT HALTED
+
+**********************************************
+                 BOOT HALTED                  
+**********************************************
+Unauthorized or modified firmware was rejected.
+Firmware execution was not started.
+2026-12-01 21:53:09,705 INFO 
+=== Secure Bootloader Verification ===
+[1] Load Root of Trust public key: OK (RSA-2048, keys/untrusted_public.pem)
+[2] Load firmware image: OK (firmware/firmware.bin, 1186 bytes)
+[3] Compute SHA-256: OK (8c489b4cf4e495dd7a80f75f6bcc60e959f033a852085d923933bbb101ac6f52)
+[4] Load digital signature: OK (signatures/firmware.sig, 256 bytes)
+[5] Verify RSA-PSS signature: FAIL (signature does not match this firmware and Root of Trust key)
+[6] Transfer execution: BOOT HALTED
+
+**********************************************
+                 BOOT HALTED                  
+**********************************************
+Unauthorized or modified firmware was rejected.
+Firmware execution was not started.
+2026-12-01 21:53:09,706 INFO 
+=== Secure Bootloader Verification ===
+[1] Load Root of Trust public key: OK (RSA-2048, keys/public_key.pem)
+[2] Load firmware image: OK (firmware/firmware.bin, 1186 bytes)
+[3] Compute SHA-256: OK (8c489b4cf4e495dd7a80f75f6bcc60e959f033a852085d923933bbb101ac6f52)
+[4] Load digital signature: FAIL (not found: signatures/missing_firmware.sig)
+[5] Verify RSA-PSS signature: SKIPPED
+[6] Transfer execution: BOOT HALTED
+
+**********************************************
+                 BOOT HALTED                  
+**********************************************
+Signature file is missing.
+Firmware execution was not started.
+2026-12-01 21:53:09,708 INFO 
+=== Secure Bootloader Verification ===
+[1] Load Root of Trust public key: OK (RSA-2048, keys/public_key.pem)
+[2] Load firmware image: OK (firmware/firmware.bin, 1186 bytes)
+[3] Compute SHA-256: OK (8c489b4cf4e495dd7a80f75f6bcc60e959f033a852085d923933bbb101ac6f52)
+[4] Load digital signature: OK (signatures/firmware_corrupted.sig, 256 bytes)
+[5] Verify RSA-PSS signature: FAIL (signature does not match this firmware and Root of Trust key)
+[6] Transfer execution: BOOT HALTED
+
+**********************************************
+                 BOOT HALTED                  
+**********************************************
+Unauthorized or modified firmware was rejected.
+Firmware execution was not started.
+2026-12-01 21:53:10,170 INFO 
+=== Secure Bootloader Verification ===
+[1] Load Root of Trust public key: OK (RSA-2048, keys/public_key.pem)
+[2] Load firmware image: OK (firmware/firmware.bin, 1186 bytes)
+[3] Compute SHA-256: OK (8c489b4cf4e495dd7a80f75f6bcc60e959f033a852085d923933bbb101ac6f52)
+[4] Load digital signature: OK (signatures/firmware.sig, 256 bytes)
+[5] Verify RSA-PSS signature: OK
+[6] Transfer execution: BOOT ALLOWED
+
+**********************************************
+                 BOOT ALLOWED                 
+**********************************************
+Digital signature is valid under the Root of Trust.
+
+--- Simulated firmware execution ---
+Image name: demo-boot-fw
+Version: 1.0.0
+Payload: 1122 bytes
+Entry (simulated): 0x08000100
+Device initialization routine completed.
+2026-12-01 21:53:10,171 INFO 
+=== Secure Bootloader Verification ===
+[1] Load Root of Trust public key: OK (RSA-2048, keys/public_key.pem)
+[2] Load firmware image: OK (firmware/firmware_modified.bin, 1186 bytes)
+[3] Compute SHA-256: OK (06387e77371f7109d01b8910b2dda847af36f6c5b206434022ccc31fe259421e)
+[4] Load digital signature: OK (signatures/firmware.sig, 256 bytes)
+[5] Verify RSA-PSS signature: FAIL (signature does not match this firmware and Root of Trust key)
+[6] Transfer execution: BOOT HALTED
+
+**********************************************
+                 BOOT HALTED                  
+**********************************************
+Unauthorized or modified firmware was rejected.
+Firmware execution was not started.
+2026-12-01 21:53:10,172 INFO 
+=== Secure Bootloader Verification ===
+[1] Load Root of Trust public key: OK (RSA-2048, keys/untrusted_public.pem)
+[2] Load firmware image: OK (firmware/firmware.bin, 1186 bytes)
+[3] Compute SHA-256: OK (8c489b4cf4e495dd7a80f75f6bcc60e959f033a852085d923933bbb101ac6f52)
+[4] Load digital signature: OK (signatures/firmware.sig, 256 bytes)
+[5] Verify RSA-PSS signature: FAIL (signature does not match this firmware and Root of Trust key)
+[6] Transfer execution: BOOT HALTED
+
+**********************************************
+                 BOOT HALTED                  
+**********************************************
+Unauthorized or modified firmware was rejected.
+Firmware execution was not started.
+2026-12-01 21:53:10,173 INFO 
+=== Secure Bootloader Verification ===
+[1] Load Root of Trust public key: OK (RSA-2048, keys/public_key.pem)
+[2] Load firmware image: OK (firmware/firmware.bin, 1186 bytes)
+[3] Compute SHA-256: OK (8c489b4cf4e495dd7a80f75f6bcc60e959f033a852085d923933bbb101ac6f52)
+[4] Load digital signature: FAIL (not found: signatures/missing_firmware.sig)
+[5] Verify RSA-PSS signature: SKIPPED
+[6] Transfer execution: BOOT HALTED
+
+**********************************************
+                 BOOT HALTED                  
+**********************************************
+Signature file is missing.
+Firmware execution was not started.
+2026-12-01 21:53:10,174 INFO 
+=== Secure Bootloader Verification ===
+[1] Load Root of Trust public key: OK (RSA-2048, keys/public_key.pem)
+[2] Load firmware image: OK (firmware/firmware.bin, 1186 bytes)
+[3] Compute SHA-256: OK (8c489b4cf4e495dd7a80f75f6bcc60e959f033a852085d923933bbb101ac6f52)
+[4] Load digital signature: OK (signatures/firmware_corrupted.sig, 256 bytes)
+[5] Verify RSA-PSS signature: FAIL (signature does not match this firmware and Root of Trust key)
+[6] Transfer execution: BOOT HALTED
+
+**********************************************
+                 BOOT HALTED                  
+**********************************************
+Unauthorized or modified firmware was rejected.
+Firmware execution was not started.
+2026-12-01 21:53:10,227 INFO 
+=== Secure Bootloader Verification ===
+[1] Load Root of Trust public key: OK (RSA-2048, keys/public_key.pem)
+[2] Load firmware image: OK (firmware/firmware.bin, 1186 bytes)
+[3] Compute SHA-256: OK (8c489b4cf4e495dd7a80f75f6bcc60e959f033a852085d923933bbb101ac6f52)
+[4] Load digital signature: FAIL (empty file: C:\Users\Mina\AppData\Local\Temp\pytest-of-Mina\pytest-1\test_bootloader_rejects_empty_0\empty.sig)
+[5] Verify RSA-PSS signature: SKIPPED
+[6] Transfer execution: BOOT HALTED
+
+**********************************************
+                 BOOT HALTED                  
+**********************************************
+Signature file is empty.
+Firmware execution was not started.
+2026-12-01 22:13:38,461 INFO 
+=== Secure Bootloader Verification ===
+[1] Load Root of Trust public key: OK (RSA-2048, keys/public_key.pem)
+[2] Load firmware image: OK (firmware/firmware.bin, 1186 bytes)
+[3] Compute SHA-256: OK (8c489b4cf4e495dd7a80f75f6bcc60e959f033a852085d923933bbb101ac6f52)
+[4] Load digital signature: OK (signatures/firmware.sig, 256 bytes)
+[5] Verify RSA-PSS signature: OK
+[6] Transfer execution: BOOT ALLOWED
+
+**********************************************
+                 BOOT ALLOWED                 
+**********************************************
+Digital signature is valid under the Root of Trust.
+
+--- Simulated firmware execution ---
+Image name: demo-boot-fw
+Version: 1.0.0
+Payload: 1122 bytes
+Entry (simulated): 0x08000100
+Device initialization routine completed.
+2026-12-01 22:13:38,462 INFO 
+=== Secure Bootloader Verification ===
+[1] Load Root of Trust public key: OK (RSA-2048, keys/public_key.pem)
+[2] Load firmware image: OK (firmware/firmware_modified.bin, 1186 bytes)
+[3] Compute SHA-256: OK (06387e77371f7109d01b8910b2dda847af36f6c5b206434022ccc31fe259421e)
+[4] Load digital signature: OK (signatures/firmware.sig, 256 bytes)
+[5] Verify RSA-PSS signature: FAIL (signature does not match this firmware and Root of Trust key)
+[6] Transfer execution: BOOT HALTED
+
+**********************************************
+                 BOOT HALTED                  
+**********************************************
+Unauthorized or modified firmware was rejected.
+Firmware execution was not started.
+2026-12-01 22:13:38,463 INFO 
+=== Secure Bootloader Verification ===
+[1] Load Root of Trust public key: OK (RSA-2048, keys/untrusted_public.pem)
+[2] Load firmware image: OK (firmware/firmware.bin, 1186 bytes)
+[3] Compute SHA-256: OK (8c489b4cf4e495dd7a80f75f6bcc60e959f033a852085d923933bbb101ac6f52)
+[4] Load digital signature: OK (signatures/firmware.sig, 256 bytes)
+[5] Verify RSA-PSS signature: FAIL (signature does not match this firmware and Root of Trust key)
+[6] Transfer execution: BOOT HALTED
+
+**********************************************
+                 BOOT HALTED                  
+**********************************************
+Unauthorized or modified firmware was rejected.
+Firmware execution was not started.
+2026-12-01 22:13:38,463 INFO 
+=== Secure Bootloader Verification ===
+[1] Load Root of Trust public key: OK (RSA-2048, keys/public_key.pem)
+[2] Load firmware image: OK (firmware/firmware.bin, 1186 bytes)
+[3] Compute SHA-256: OK (8c489b4cf4e495dd7a80f75f6bcc60e959f033a852085d923933bbb101ac6f52)
+[4] Load digital signature: FAIL (not found: signatures/missing_firmware.sig)
+[5] Verify RSA-PSS signature: SKIPPED
+[6] Transfer execution: BOOT HALTED
+
+**********************************************
+                 BOOT HALTED                  
+**********************************************
+Signature file is missing.
+Firmware execution was not started.
+2026-12-01 22:13:38,464 INFO 
+=== Secure Bootloader Verification ===
+[1] Load Root of Trust public key: OK (RSA-2048, keys/public_key.pem)
+[2] Load firmware image: OK (firmware/firmware.bin, 1186 bytes)
+[3] Compute SHA-256: OK (8c489b4cf4e495dd7a80f75f6bcc60e959f033a852085d923933bbb101ac6f52)
+[4] Load digital signature: OK (signatures/firmware_corrupted.sig, 256 bytes)
+[5] Verify RSA-PSS signature: FAIL (signature does not match this firmware and Root of Trust key)
+[6] Transfer execution: BOOT HALTED
+
+**********************************************
+                 BOOT HALTED                  
+**********************************************
+Unauthorized or modified firmware was rejected.
+Firmware execution was not started.
+2026-12-01 22:13:38,514 INFO 
+=== Secure Bootloader Verification ===
+[1] Load Root of Trust public key: OK (RSA-2048, keys/public_key.pem)
+[2] Load firmware image: OK (firmware/firmware.bin, 1186 bytes)
+[3] Compute SHA-256: OK (8c489b4cf4e495dd7a80f75f6bcc60e959f033a852085d923933bbb101ac6f52)
+[4] Load digital signature: FAIL (empty file: C:\Users\Mina\AppData\Local\Temp\pytest-of-Mina\pytest-2\test_bootloader_rejects_empty_0\empty.sig)
+[5] Verify RSA-PSS signature: SKIPPED
+[6] Transfer execution: BOOT HALTED
+
+**********************************************
+                 BOOT HALTED                  
+**********************************************
+Signature file is empty.
+Firmware execution was not started.
+2026-12-01 22:16:34,328 INFO 
+=== Secure Bootloader Verification ===
+[1] Load Root of Trust public key: OK (RSA-2048, keys/public_key.pem)
+[2] Load firmware image: OK (firmware/firmware.bin, 1186 bytes)
+[3] Compute SHA-256: OK (8c489b4cf4e495dd7a80f75f6bcc60e959f033a852085d923933bbb101ac6f52)
+[4] Load digital signature: OK (signatures/firmware.sig, 256 bytes)
+[5] Verify RSA-PSS signature: OK
+[6] Transfer execution: BOOT ALLOWED
+
+**********************************************
+                 BOOT ALLOWED                 
+**********************************************
+Digital signature is valid under the Root of Trust.
+
+--- Simulated firmware execution ---
+Image name: demo-boot-fw
+Version: 1.0.0
+Payload: 1122 bytes
+Entry (simulated): 0x08000100
+Device initialization routine completed.
+2026-12-01 22:16:34,339 INFO 
+=== Secure Bootloader Verification ===
+[1] Load Root of Trust public key: OK (RSA-2048, keys/public_key.pem)
+[2] Load firmware image: OK (firmware/firmware_modified.bin, 1186 bytes)
+[3] Compute SHA-256: OK (06387e77371f7109d01b8910b2dda847af36f6c5b206434022ccc31fe259421e)
+[4] Load digital signature: OK (signatures/firmware.sig, 256 bytes)
+[5] Verify RSA-PSS signature: FAIL (signature does not match this firmware and Root of Trust key)
+[6] Transfer execution: BOOT HALTED
+
+**********************************************
+                 BOOT HALTED                  
+**********************************************
+Unauthorized or modified firmware was rejected.
+Firmware execution was not started.
+2026-12-01 22:16:34,401 INFO 
+=== Secure Bootloader Verification ===
+[1] Load Root of Trust public key: OK (RSA-2048, keys/untrusted_public.pem)
+[2] Load firmware image: OK (firmware/firmware.bin, 1186 bytes)
+[3] Compute SHA-256: OK (8c489b4cf4e495dd7a80f75f6bcc60e959f033a852085d923933bbb101ac6f52)
+[4] Load digital signature: OK (signatures/firmware.sig, 256 bytes)
+[5] Verify RSA-PSS signature: FAIL (signature does not match this firmware and Root of Trust key)
+[6] Transfer execution: BOOT HALTED
+
+**********************************************
+                 BOOT HALTED                  
+**********************************************
+Unauthorized or modified firmware was rejected.
+Firmware execution was not started.
+2026-12-01 22:16:34,406 INFO 
+=== Secure Bootloader Verification ===
+[1] Load Root of Trust public key: OK (RSA-2048, keys/public_key.pem)
+[2] Load firmware image: OK (firmware/firmware.bin, 1186 bytes)
+[3] Compute SHA-256: OK (8c489b4cf4e495dd7a80f75f6bcc60e959f033a852085d923933bbb101ac6f52)
+[4] Load digital signature: FAIL (not found: signatures/missing_firmware.sig)
+[5] Verify RSA-PSS signature: SKIPPED
+[6] Transfer execution: BOOT HALTED
+
+**********************************************
+                 BOOT HALTED                  
+**********************************************
+Signature file is missing.
+Firmware execution was not started.
+2026-12-01 22:16:34,410 INFO 
+=== Secure Bootloader Verification ===
+[1] Load Root of Trust public key: OK (RSA-2048, keys/public_key.pem)
+[2] Load firmware image: OK (firmware/firmware.bin, 1186 bytes)
+[3] Compute SHA-256: OK (8c489b4cf4e495dd7a80f75f6bcc60e959f033a852085d923933bbb101ac6f52)
+[4] Load digital signature: OK (signatures/firmware_corrupted.sig, 256 bytes)
+[5] Verify RSA-PSS signature: FAIL (signature does not match this firmware and Root of Trust key)
+[6] Transfer execution: BOOT HALTED
+
+**********************************************
+                 BOOT HALTED                  
+**********************************************
+Unauthorized or modified firmware was rejected.
+Firmware execution was not started.
+2026-12-01 22:16:34,503 INFO 
+=== Secure Bootloader Verification ===
+[1] Load Root of Trust public key: OK (RSA-2048, keys/public_key.pem)
+[2] Load firmware image: OK (firmware/firmware.bin, 1186 bytes)
+[3] Compute SHA-256: OK (8c489b4cf4e495dd7a80f75f6bcc60e959f033a852085d923933bbb101ac6f52)
+[4] Load digital signature: OK (signatures/firmware.sig, 256 bytes)
+[5] Verify RSA-PSS signature: OK
+[6] Transfer execution: BOOT ALLOWED
+
+**********************************************
+                 BOOT ALLOWED                 
+**********************************************
+Digital signature is valid under the Root of Trust.
+
+--- Simulated firmware execution ---
+Image name: demo-boot-fw
+Version: 1.0.0
+Payload: 1122 bytes
+Entry (simulated): 0x08000100
+Device initialization routine completed.
+2026-12-01 22:16:36,858 INFO 
+=== Secure Bootloader Verification ===
+[1] Load Root of Trust public key: OK (RSA-2048, keys/public_key.pem)
+[2] Load firmware image: OK (firmware/firmware.bin, 1186 bytes)
+[3] Compute SHA-256: OK (8c489b4cf4e495dd7a80f75f6bcc60e959f033a852085d923933bbb101ac6f52)
+[4] Load digital signature: OK (signatures/firmware.sig, 256 bytes)
+[5] Verify RSA-PSS signature: OK
+[6] Transfer execution: BOOT ALLOWED
+
+**********************************************
+                 BOOT ALLOWED                 
+**********************************************
+Digital signature is valid under the Root of Trust.
+
+--- Simulated firmware execution ---
+Image name: demo-boot-fw
+Version: 1.0.0
+Payload: 1122 bytes
+Entry (simulated): 0x08000100
+Device initialization routine completed.
+2026-12-01 22:16:36,859 INFO 
+=== Secure Bootloader Verification ===
+[1] Load Root of Trust public key: OK (RSA-2048, keys/public_key.pem)
+[2] Load firmware image: OK (firmware/firmware_modified.bin, 1186 bytes)
+[3] Compute SHA-256: OK (06387e77371f7109d01b8910b2dda847af36f6c5b206434022ccc31fe259421e)
+[4] Load digital signature: OK (signatures/firmware.sig, 256 bytes)
+[5] Verify RSA-PSS signature: FAIL (signature does not match this firmware and Root of Trust key)
+[6] Transfer execution: BOOT HALTED
+
+**********************************************
+                 BOOT HALTED                  
+**********************************************
+Unauthorized or modified firmware was rejected.
+Firmware execution was not started.
+2026-12-01 22:16:36,860 INFO 
+=== Secure Bootloader Verification ===
+[1] Load Root of Trust public key: OK (RSA-2048, keys/untrusted_public.pem)
+[2] Load firmware image: OK (firmware/firmware.bin, 1186 bytes)
+[3] Compute SHA-256: OK (8c489b4cf4e495dd7a80f75f6bcc60e959f033a852085d923933bbb101ac6f52)
+[4] Load digital signature: OK (signatures/firmware.sig, 256 bytes)
+[5] Verify RSA-PSS signature: FAIL (signature does not match this firmware and Root of Trust key)
+[6] Transfer execution: BOOT HALTED
+
+**********************************************
+                 BOOT HALTED                  
+**********************************************
+Unauthorized or modified firmware was rejected.
+Firmware execution was not started.
+2026-12-01 22:16:36,861 INFO 
+=== Secure Bootloader Verification ===
+[1] Load Root of Trust public key: OK (RSA-2048, keys/public_key.pem)
+[2] Load firmware image: OK (firmware/firmware.bin, 1186 bytes)
+[3] Compute SHA-256: OK (8c489b4cf4e495dd7a80f75f6bcc60e959f033a852085d923933bbb101ac6f52)
+[4] Load digital signature: FAIL (not found: signatures/missing_firmware.sig)
+[5] Verify RSA-PSS signature: SKIPPED
+[6] Transfer execution: BOOT HALTED
+
+**********************************************
+                 BOOT HALTED                  
+**********************************************
+Signature file is missing.
+Firmware execution was not started.
+2026-12-01 22:16:36,862 INFO 
+=== Secure Bootloader Verification ===
+[1] Load Root of Trust public key: OK (RSA-2048, keys/public_key.pem)
+[2] Load firmware image: OK (firmware/firmware.bin, 1186 bytes)
+[3] Compute SHA-256: OK (8c489b4cf4e495dd7a80f75f6bcc60e959f033a852085d923933bbb101ac6f52)
+[4] Load digital signature: OK (signatures/firmware_corrupted.sig, 256 bytes)
+[5] Verify RSA-PSS signature: FAIL (signature does not match this firmware and Root of Trust key)
+[6] Transfer execution: BOOT HALTED
+
+**********************************************
+                 BOOT HALTED                  
+**********************************************
+Unauthorized or modified firmware was rejected.
+Firmware execution was not started.
+2026-12-01 22:16:36,883 INFO 
+=== Secure Bootloader Verification ===
+[1] Load Root of Trust public key: OK (RSA-2048, keys/public_key.pem)
+[2] Load firmware image: OK (firmware/firmware.bin, 1186 bytes)
+[3] Compute SHA-256: OK (8c489b4cf4e495dd7a80f75f6bcc60e959f033a852085d923933bbb101ac6f52)
+[4] Load digital signature: FAIL (empty file: C:\Users\Mina\AppData\Local\Temp\pytest-of-Mina\pytest-3\test_bootloader_rejects_empty_0\empty.sig)
+[5] Verify RSA-PSS signature: SKIPPED
+[6] Transfer execution: BOOT HALTED
+
+**********************************************
+                 BOOT HALTED                  
+**********************************************
+Signature file is empty.
+Firmware execution was not started.
+2026-12-01 22:16:43,738 INFO 
+=== Secure Bootloader Verification ===
+[1] Load Root of Trust public key: OK (RSA-2048, keys/public_key.pem)
+[2] Load firmware image: OK (firmware/firmware.bin, 1186 bytes)
+[3] Compute SHA-256: OK (8c489b4cf4e495dd7a80f75f6bcc60e959f033a852085d923933bbb101ac6f52)
+[4] Load digital signature: OK (signatures/firmware.sig, 256 bytes)
+[5] Verify RSA-PSS signature: OK
+[6] Transfer execution: BOOT ALLOWED
+
+**********************************************
+                 BOOT ALLOWED                 
+**********************************************
+Digital signature is valid under the Root of Trust.
+
+--- Simulated firmware execution ---
+Image name: demo-boot-fw
+Version: 1.0.0
+Payload: 1122 bytes
+Entry (simulated): 0x08000100
+Device initialization routine completed.
+2026-12-01 22:16:43,739 INFO 
+=== Secure Bootloader Verification ===
+[1] Load Root of Trust public key: OK (RSA-2048, keys/public_key.pem)
+[2] Load firmware image: OK (firmware/firmware_modified.bin, 1186 bytes)
+[3] Compute SHA-256: OK (06387e77371f7109d01b8910b2dda847af36f6c5b206434022ccc31fe259421e)
+[4] Load digital signature: OK (signatures/firmware.sig, 256 bytes)
+[5] Verify RSA-PSS signature: FAIL (signature does not match this firmware and Root of Trust key)
+[6] Transfer execution: BOOT HALTED
+
+**********************************************
+                 BOOT HALTED                  
+**********************************************
+Unauthorized or modified firmware was rejected.
+Firmware execution was not started.
+2026-12-01 22:16:43,739 INFO 
+=== Secure Bootloader Verification ===
+[1] Load Root of Trust public key: OK (RSA-2048, keys/untrusted_public.pem)
+[2] Load firmware image: OK (firmware/firmware.bin, 1186 bytes)
+[3] Compute SHA-256: OK (8c489b4cf4e495dd7a80f75f6bcc60e959f033a852085d923933bbb101ac6f52)
+[4] Load digital signature: OK (signatures/firmware.sig, 256 bytes)
+[5] Verify RSA-PSS signature: FAIL (signature does not match this firmware and Root of Trust key)
+[6] Transfer execution: BOOT HALTED
+
+**********************************************
+                 BOOT HALTED                  
+**********************************************
+Unauthorized or modified firmware was rejected.
+Firmware execution was not started.
+2026-12-01 22:16:43,740 INFO 
+=== Secure Bootloader Verification ===
+[1] Load Root of Trust public key: OK (RSA-2048, keys/public_key.pem)
+[2] Load firmware image: OK (firmware/firmware.bin, 1186 bytes)
+[3] Compute SHA-256: OK (8c489b4cf4e495dd7a80f75f6bcc60e959f033a852085d923933bbb101ac6f52)
+[4] Load digital signature: FAIL (not found: signatures/missing_firmware.sig)
+[5] Verify RSA-PSS signature: SKIPPED
+[6] Transfer execution: BOOT HALTED
+
+**********************************************
+                 BOOT HALTED                  
+**********************************************
+Signature file is missing.
+Firmware execution was not started.
+2026-12-01 22:16:43,741 INFO 
+=== Secure Bootloader Verification ===
+[1] Load Root of Trust public key: OK (RSA-2048, keys/public_key.pem)
+[2] Load firmware image: OK (firmware/firmware.bin, 1186 bytes)
+[3] Compute SHA-256: OK (8c489b4cf4e495dd7a80f75f6bcc60e959f033a852085d923933bbb101ac6f52)
+[4] Load digital signature: OK (signatures/firmware_corrupted.sig, 256 bytes)
+[5] Verify RSA-PSS signature: FAIL (signature does not match this firmware and Root of Trust key)
+[6] Transfer execution: BOOT HALTED
+
+**********************************************
+                 BOOT HALTED                  
+**********************************************
+Unauthorized or modified firmware was rejected.
+Firmware execution was not started.
+2026-12-01 22:26:34,421 INFO 
+=== Secure Bootloader Verification ===
+[1] Load Root of Trust public key: OK (RSA-2048, keys/public_key.pem)
+[2] Load firmware image: OK (firmware/firmware.bin, 1186 bytes)
+[3] Compute SHA-256: OK (8c489b4cf4e495dd7a80f75f6bcc60e959f033a852085d923933bbb101ac6f52)
+[4] Load digital signature: OK (signatures/firmware.sig, 256 bytes)
+[5] Verify RSA-PSS signature: OK
+[6] Transfer execution: BOOT ALLOWED
+
+**********************************************
+                 BOOT ALLOWED                 
+**********************************************
+Digital signature is valid under the Root of Trust.
+
+--- Simulated firmware execution ---
+Image name: demo-boot-fw
+Version: 1.0.0
+Payload: 1122 bytes
+Entry (simulated): 0x08000100
+Device initialization routine completed.
+2026-12-01 22:26:34,424 INFO 
+=== Secure Bootloader Verification ===
+[1] Load Root of Trust public key: OK (RSA-2048, keys/public_key.pem)
+[2] Load firmware image: OK (firmware/firmware_modified.bin, 1186 bytes)
+[3] Compute SHA-256: OK (06387e77371f7109d01b8910b2dda847af36f6c5b206434022ccc31fe259421e)
+[4] Load digital signature: OK (signatures/firmware.sig, 256 bytes)
+[5] Verify RSA-PSS signature: FAIL (signature does not match this firmware and Root of Trust key)
+[6] Transfer execution: BOOT HALTED
+
+**********************************************
+                 BOOT HALTED                  
+**********************************************
+Unauthorized or modified firmware was rejected.
+Firmware execution was not started.
+2026-12-01 22:26:34,425 INFO 
+=== Secure Bootloader Verification ===
+[1] Load Root of Trust public key: OK (RSA-2048, keys/untrusted_public.pem)
+[2] Load firmware image: OK (firmware/firmware.bin, 1186 bytes)
+[3] Compute SHA-256: OK (8c489b4cf4e495dd7a80f75f6bcc60e959f033a852085d923933bbb101ac6f52)
+[4] Load digital signature: OK (signatures/firmware.sig, 256 bytes)
+[5] Verify RSA-PSS signature: FAIL (signature does not match this firmware and Root of Trust key)
+[6] Transfer execution: BOOT HALTED
+
+**********************************************
+                 BOOT HALTED                  
+**********************************************
+Unauthorized or modified firmware was rejected.
+Firmware execution was not started.
+2026-12-01 22:26:34,426 INFO 
+=== Secure Bootloader Verification ===
+[1] Load Root of Trust public key: OK (RSA-2048, keys/public_key.pem)
+[2] Load firmware image: OK (firmware/firmware.bin, 1186 bytes)
+[3] Compute SHA-256: OK (8c489b4cf4e495dd7a80f75f6bcc60e959f033a852085d923933bbb101ac6f52)
+[4] Load digital signature: FAIL (not found: signatures/missing_firmware.sig)
+[5] Verify RSA-PSS signature: SKIPPED
+[6] Transfer execution: BOOT HALTED
+
+**********************************************
+                 BOOT HALTED                  
+**********************************************
+Signature file is missing.
+Firmware execution was not started.
+2026-12-01 22:26:34,427 INFO 
+=== Secure Bootloader Verification ===
+[1] Load Root of Trust public key: OK (RSA-2048, keys/public_key.pem)
+[2] Load firmware image: OK (firmware/firmware.bin, 1186 bytes)
+[3] Compute SHA-256: OK (8c489b4cf4e495dd7a80f75f6bcc60e959f033a852085d923933bbb101ac6f52)
+[4] Load digital signature: OK (signatures/firmware_corrupted.sig, 256 bytes)
+[5] Verify RSA-PSS signature: FAIL (signature does not match this firmware and Root of Trust key)
+[6] Transfer execution: BOOT HALTED
+
+**********************************************
+                 BOOT HALTED                  
+**********************************************
+Unauthorized or modified firmware was rejected.
+Firmware execution was not started.
+2026-12-01 22:27:37,699 INFO 
+=== Secure Bootloader Verification ===
+[1] Load Root of Trust public key: OK (RSA-2048, keys/public_key.pem)
+[2] Load firmware image: OK (firmware/firmware.bin, 1186 bytes)
+[3] Compute SHA-256: OK (8c489b4cf4e495dd7a80f75f6bcc60e959f033a852085d923933bbb101ac6f52)
+[4] Load digital signature: FAIL (not found: signatures/firmware.sig)
+[5] Verify RSA-PSS signature: SKIPPED
+[6] Transfer execution: BOOT HALTED
+
+**********************************************
+                 BOOT HALTED                  
+**********************************************
+Signature file is missing.
+Firmware execution was not started.
+2026-12-01 22:27:41,141 INFO 
+=== Secure Bootloader Verification ===
+[1] Load Root of Trust public key: OK (RSA-2048, keys/untrusted_public.pem)
+[2] Load firmware image: OK (firmware/firmware.bin, 1186 bytes)
+[3] Compute SHA-256: OK (8c489b4cf4e495dd7a80f75f6bcc60e959f033a852085d923933bbb101ac6f52)
+[4] Load digital signature: FAIL (not found: signatures/firmware.sig)
+[5] Verify RSA-PSS signature: SKIPPED
+[6] Transfer execution: BOOT HALTED
+
+**********************************************
+                 BOOT HALTED                  
+**********************************************
+Signature file is missing.
+Firmware execution was not started.
+2026-12-01 22:27:43,001 INFO 
+=== Secure Bootloader Verification ===
+[1] Load Root of Trust public key: OK (RSA-2048, keys/public_key.pem)
+[2] Load firmware image: OK (firmware/firmware.bin, 1186 bytes)
+[3] Compute SHA-256: OK (8c489b4cf4e495dd7a80f75f6bcc60e959f033a852085d923933bbb101ac6f52)
+[4] Load digital signature: FAIL (not found: signatures/missing_firmware.sig)
+[5] Verify RSA-PSS signature: SKIPPED
+[6] Transfer execution: BOOT HALTED
+
+**********************************************
+                 BOOT HALTED                  
+**********************************************
+Signature file is missing.
+Firmware execution was not started.
+2026-12-01 22:27:44,310 INFO 
+=== Secure Bootloader Verification ===
+[1] Load Root of Trust public key: OK (RSA-2048, keys/public_key.pem)
+[2] Load firmware image: OK (firmware/firmware.bin, 1186 bytes)
+[3] Compute SHA-256: OK (8c489b4cf4e495dd7a80f75f6bcc60e959f033a852085d923933bbb101ac6f52)
+[4] Load digital signature: FAIL (not found: signatures/missing_firmware.sig)
+[5] Verify RSA-PSS signature: SKIPPED
+[6] Transfer execution: BOOT HALTED
+
+**********************************************
+                 BOOT HALTED                  
+**********************************************
+Signature file is missing.
+Firmware execution was not started.
+2026-12-01 22:28:25,657 INFO 
+=== Secure Bootloader Verification ===
+[1] Load Root of Trust public key: OK (RSA-2048, keys/public_key.pem)
+[2] Load firmware image: OK (firmware/firmware.bin, 1186 bytes)
+[3] Compute SHA-256: OK (8c489b4cf4e495dd7a80f75f6bcc60e959f033a852085d923933bbb101ac6f52)
+[4] Load digital signature: OK (signatures/firmware.sig, 256 bytes)
+[5] Verify RSA-PSS signature: OK
+[6] Transfer execution: BOOT ALLOWED
+
+**********************************************
+                 BOOT ALLOWED                 
+**********************************************
+Digital signature is valid under the Root of Trust.
+
+--- Simulated firmware execution ---
+Image name: demo-boot-fw
+Version: 1.0.0
+Payload: 1122 bytes
+Entry (simulated): 0x08000100
+Device initialization routine completed.
+2026-12-01 22:28:26,263 INFO 
+=== Secure Bootloader Verification ===
+[1] Load Root of Trust public key: OK (RSA-2048, keys/public_key.pem)
+[2] Load firmware image: OK (firmware/firmware_modified.bin, 1186 bytes)
+[3] Compute SHA-256: OK (06387e77371f7109d01b8910b2dda847af36f6c5b206434022ccc31fe259421e)
+[4] Load digital signature: OK (signatures/firmware.sig, 256 bytes)
+[5] Verify RSA-PSS signature: FAIL (signature does not match this firmware and Root of Trust key)
+[6] Transfer execution: BOOT HALTED
+
+**********************************************
+                 BOOT HALTED                  
+**********************************************
+Unauthorized or modified firmware was rejected.
+Firmware execution was not started.
+2026-12-01 22:28:26,971 INFO 
+=== Secure Bootloader Verification ===
+[1] Load Root of Trust public key: OK (RSA-2048, keys/public_key.pem)
+[2] Load firmware image: OK (firmware/firmware.bin, 1186 bytes)
+[3] Compute SHA-256: OK (8c489b4cf4e495dd7a80f75f6bcc60e959f033a852085d923933bbb101ac6f52)
+[4] Load digital signature: OK (signatures/firmware.sig, 256 bytes)
+[5] Verify RSA-PSS signature: OK
+[6] Transfer execution: BOOT ALLOWED
+
+**********************************************
+                 BOOT ALLOWED                 
+**********************************************
+Digital signature is valid under the Root of Trust.
+
+--- Simulated firmware execution ---
+Image name: demo-boot-fw
+Version: 1.0.0
+Payload: 1122 bytes
+Entry (simulated): 0x08000100
+Device initialization routine completed.
+2026-12-01 22:28:26,972 INFO 
+=== Secure Bootloader Verification ===
+[1] Load Root of Trust public key: OK (RSA-2048, keys/public_key.pem)
+[2] Load firmware image: OK (firmware/firmware_modified.bin, 1186 bytes)
+[3] Compute SHA-256: OK (06387e77371f7109d01b8910b2dda847af36f6c5b206434022ccc31fe259421e)
+[4] Load digital signature: OK (signatures/firmware.sig, 256 bytes)
+[5] Verify RSA-PSS signature: FAIL (signature does not match this firmware and Root of Trust key)
+[6] Transfer execution: BOOT HALTED
+
+**********************************************
+                 BOOT HALTED                  
+**********************************************
+Unauthorized or modified firmware was rejected.
+Firmware execution was not started.
+2026-12-01 22:28:26,974 INFO 
+=== Secure Bootloader Verification ===
+[1] Load Root of Trust public key: OK (RSA-2048, keys/untrusted_public.pem)
+[2] Load firmware image: OK (firmware/firmware.bin, 1186 bytes)
+[3] Compute SHA-256: OK (8c489b4cf4e495dd7a80f75f6bcc60e959f033a852085d923933bbb101ac6f52)
+[4] Load digital signature: OK (signatures/firmware.sig, 256 bytes)
+[5] Verify RSA-PSS signature: FAIL (signature does not match this firmware and Root of Trust key)
+[6] Transfer execution: BOOT HALTED
+
+**********************************************
+                 BOOT HALTED                  
+**********************************************
+Unauthorized or modified firmware was rejected.
+Firmware execution was not started.
+2026-12-01 22:28:26,975 INFO 
+=== Secure Bootloader Verification ===
+[1] Load Root of Trust public key: OK (RSA-2048, keys/public_key.pem)
+[2] Load firmware image: OK (firmware/firmware.bin, 1186 bytes)
+[3] Compute SHA-256: OK (8c489b4cf4e495dd7a80f75f6bcc60e959f033a852085d923933bbb101ac6f52)
+[4] Load digital signature: FAIL (not found: signatures/missing_firmware.sig)
+[5] Verify RSA-PSS signature: SKIPPED
+[6] Transfer execution: BOOT HALTED
+
+**********************************************
+                 BOOT HALTED                  
+**********************************************
+Signature file is missing.
+Firmware execution was not started.
+2026-12-01 22:28:26,977 INFO 
+=== Secure Bootloader Verification ===
+[1] Load Root of Trust public key: OK (RSA-2048, keys/public_key.pem)
+[2] Load firmware image: OK (firmware/firmware.bin, 1186 bytes)
+[3] Compute SHA-256: OK (8c489b4cf4e495dd7a80f75f6bcc60e959f033a852085d923933bbb101ac6f52)
+[4] Load digital signature: OK (signatures/firmware_corrupted.sig, 256 bytes)
+[5] Verify RSA-PSS signature: FAIL (signature does not match this firmware and Root of Trust key)
+[6] Transfer execution: BOOT HALTED
+
+**********************************************
+                 BOOT HALTED                  
+**********************************************
+Unauthorized or modified firmware was rejected.
+Firmware execution was not started.
+2026-12-01 22:28:31,636 INFO 
+=== Secure Bootloader Verification ===
+[1] Load Root of Trust public key: OK (RSA-2048, keys/public_key.pem)
+[2] Load firmware image: OK (firmware/firmware.bin, 1186 bytes)
+[3] Compute SHA-256: OK (8c489b4cf4e495dd7a80f75f6bcc60e959f033a852085d923933bbb101ac6f52)
+[4] Load digital signature: OK (signatures/firmware.sig, 256 bytes)
+[5] Verify RSA-PSS signature: OK
+[6] Transfer execution: BOOT ALLOWED
+
+**********************************************
+                 BOOT ALLOWED                 
+**********************************************
+Digital signature is valid under the Root of Trust.
+
+--- Simulated firmware execution ---
+Image name: demo-boot-fw
+Version: 1.0.0
+Payload: 1122 bytes
+Entry (simulated): 0x08000100
+Device initialization routine completed.
+2026-12-01 22:28:31,638 INFO 
+=== Secure Bootloader Verification ===
+[1] Load Root of Trust public key: OK (RSA-2048, keys/public_key.pem)
+[2] Load firmware image: OK (firmware/firmware_modified.bin, 1186 bytes)
+[3] Compute SHA-256: OK (06387e77371f7109d01b8910b2dda847af36f6c5b206434022ccc31fe259421e)
+[4] Load digital signature: OK (signatures/firmware.sig, 256 bytes)
+[5] Verify RSA-PSS signature: FAIL (signature does not match this firmware and Root of Trust key)
+[6] Transfer execution: BOOT HALTED
+
+**********************************************
+                 BOOT HALTED                  
+**********************************************
+Unauthorized or modified firmware was rejected.
+Firmware execution was not started.
+2026-12-01 22:28:31,639 INFO 
+=== Secure Bootloader Verification ===
+[1] Load Root of Trust public key: OK (RSA-2048, keys/untrusted_public.pem)
+[2] Load firmware image: OK (firmware/firmware.bin, 1186 bytes)
+[3] Compute SHA-256: OK (8c489b4cf4e495dd7a80f75f6bcc60e959f033a852085d923933bbb101ac6f52)
+[4] Load digital signature: OK (signatures/firmware.sig, 256 bytes)
+[5] Verify RSA-PSS signature: FAIL (signature does not match this firmware and Root of Trust key)
+[6] Transfer execution: BOOT HALTED
+
+**********************************************
+                 BOOT HALTED                  
+**********************************************
+Unauthorized or modified firmware was rejected.
+Firmware execution was not started.
+2026-12-01 22:28:31,641 INFO 
+=== Secure Bootloader Verification ===
+[1] Load Root of Trust public key: OK (RSA-2048, keys/public_key.pem)
+[2] Load firmware image: OK (firmware/firmware.bin, 1186 bytes)
+[3] Compute SHA-256: OK (8c489b4cf4e495dd7a80f75f6bcc60e959f033a852085d923933bbb101ac6f52)
+[4] Load digital signature: FAIL (not found: signatures/missing_firmware.sig)
+[5] Verify RSA-PSS signature: SKIPPED
+[6] Transfer execution: BOOT HALTED
+
+**********************************************
+                 BOOT HALTED                  
+**********************************************
+Signature file is missing.
+Firmware execution was not started.
+2026-12-01 22:28:31,643 INFO 
+=== Secure Bootloader Verification ===
+[1] Load Root of Trust public key: OK (RSA-2048, keys/public_key.pem)
+[2] Load firmware image: OK (firmware/firmware.bin, 1186 bytes)
+[3] Compute SHA-256: OK (8c489b4cf4e495dd7a80f75f6bcc60e959f033a852085d923933bbb101ac6f52)
+[4] Load digital signature: OK (signatures/firmware_corrupted.sig, 256 bytes)
+[5] Verify RSA-PSS signature: FAIL (signature does not match this firmware and Root of Trust key)
+[6] Transfer execution: BOOT HALTED
+
+**********************************************
+                 BOOT HALTED                  
+**********************************************
+Unauthorized or modified firmware was rejected.
+Firmware execution was not started.
